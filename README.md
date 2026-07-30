@@ -5,9 +5,6 @@ It covers two-way ETH & ERC-20 bridging, batch distribution, contract deployment
 and multi-account loop stress tests. Good for solo devs self-testing, ecosystem
 PoCs, and team integration checks.
 
-This is a JavaScript port of the original Python tool
-([optimus-a1/giwa-bot](https://github.com/optimus-a1/giwa-bot)), rewritten with
-**ethers v6**, **solc**, and **chalk**. All output and comments are in English.
 
 > ⚠ **TESTNET ONLY!** Never import mainnet private keys or use with real assets.
 
