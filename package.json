@@ -1,0 +1,17 @@
+{
+  "name": "giwa-bot-js",
+  "version": "2.0.0",
+  "description": "GIWA <-> Sepolia bridge automation test tool (JavaScript / Node.js port)",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "auto": "node bot.js --auto-start-cycle"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "ethers": "^6.13.0",
+    "evm_accounts": "^1.0.0",
+    "solc": "^0.8.26"
+  },
+  "license": "MIT"
+}
