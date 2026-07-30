@@ -41,7 +41,8 @@ giwa-bot-js/
 Requires **Node.js 18+** (tested on Node 22).
 
 ```bash
-cd giwa-bot-js
+git clone https://github.com/shellproject318-wq/giwa-farming-bot.git
+cd giwa-farming-bot
 npm install
 ```
 
